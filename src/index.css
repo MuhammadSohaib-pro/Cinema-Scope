@@ -1,0 +1,107 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap");
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #e8e7e3;
+
+  --card: #141414;
+  --card-foreground: #e8e7e3;
+
+  --popover: #141414;
+  --popover-foreground: #e8e7e3;
+
+  --primary: #e8ba30;
+  --primary-foreground: #0a0a0a;
+
+  --secondary: #242424;
+  --secondary-foreground: #e8e7e3;
+
+  --muted: #1f1f1f;
+  --muted-foreground: #8c8c8c;
+
+  --accent: #b8952e;
+  --accent-foreground: #0a0a0a;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #f8fafc;
+
+  --border: #2e2e2e;
+  --input: #2e2e2e;
+  --ring: #e8ba30;
+
+  --radius: 0.75rem;
+
+  /* Gradients converted */
+  --gradient-gold: linear-gradient(135deg, #e8ba30 0%, #da840b 100%);
+
+  --gradient-dark: linear-gradient(180deg, #0f0f0f 0%, #050505 100%);
+
+  --gradient-card: linear-gradient(145deg, #1a1a1a 0%, #0f0f0f 100%);
+
+  /* Shadows */
+  --shadow-card: 0 8px 32px -8px rgba(0, 0, 0, 0.6);
+  --shadow-card-hover: 0 16px 48px -12px rgba(0, 0, 0, 0.8),
+    0 0 0 1px rgba(232, 186, 48, 0.2);
+  --shadow-glow: 0 0 40px -10px rgba(232, 186, 48, 0.3);
+
+  --font-display: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--gradient-dark);
+  min-height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+}
+
+.background-color {
+  background-color: var(--background);
+}
+.background-primary {
+  background-color: var(--primary);
+}
+
+.input-background {
+  background-color: var(--input);
+}
+
+.text-foreground {
+  color: var(--foreground);
+}
+
+.primary-text {
+  color: var(--primary);
+}
+
+.bg-text {
+  color: var(--background);
+}
+
+.gradient-text {
+  background: var(--gradient-gold);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-gold {
+  background: var(--gradient-gold);
+}
+
+.gradient-dark {
+  background: var(--gradient-dark);
+}
+.muted-foreground {
+  color: var(--muted-foreground);
+}

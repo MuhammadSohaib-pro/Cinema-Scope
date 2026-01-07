@@ -1,0 +1,173 @@
+.full-height-width {
+  height: 100vh;
+  width: 100vw;
+}
+
+.logo {
+  height: 40px;
+  width: 40px;
+}
+
+.hero-section {
+  width: 700px;
+}
+
+.hero-section-form {
+  width: 900px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 30px;
+  color: var(--muted-foreground);
+}
+
+@media (max-width: 750px) {
+  .hero-section {
+    width: 100%;
+  }
+
+  .hero-section-form {
+    width: 100%;
+  }
+}
+
+.hero-section-form .search-input {
+  background-color: var(--input);
+  border: 1px solid var(--border);
+  padding: 1rem 3.5rem;
+  color: var(--foreground);
+}
+.hero-section-form .search-input::placeholder {
+  color: var(--muted-foreground);
+}
+.hero-section-form .search-input:focus {
+  background-color: var(--input);
+  outline: solid var(--ring);
+  border: 1px solid var(--border);
+  color: var(--foreground);
+}
+
+.hero-section-form .search-input:focus-visible {
+  background-color: var(--input);
+  border: 1px solid var(--border);
+  outline: solid var(--ring);
+}
+
+.hero-section-form .search-input:focus-within {
+  background-color: var(--input);
+  border: 1px solid var(--border);
+  outline: solid var(--ring);
+}
+
+.radius {
+  border-radius: var(--radius);
+}
+
+.hero-section-form .search-btn {
+  background-color: var(--primary);
+  border: 0px;
+}
+
+.hero-section-form .search-btn:hover:not(:disabled) {
+  background-color: var(--primary);
+  box-shadow: var(--shadow-glow);
+  border: 0px;
+}
+
+.search-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.hero-section-form .search-btn:focus-visible {
+  box-shadow: var(--shadow-glow);
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.hero-section-form .search-btn:disabled {
+  background-color: var(--accent);
+  border: 0px;
+  color: var(--foreground);
+  pointer-events: none;
+}
+
+.card-section > .movie-card {
+  background: var(--card);
+}
+
+.card-section > .movie-card {
+  border: 1px solid var(--card);
+  box-shadow: var(--shadow-card);
+}
+
+.card-section > .movie-card:hover {
+  border: 1px solid var(--primary);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.movie-card:hover .detail-btn {
+  visibility: visible;
+}
+
+.card-image > .detail-btn {
+  visibility: hidden;
+  background-color: var(--primary);
+  border: 0px;
+  position: absolute;
+  width: 80%;
+  bottom: 10px;
+  transition: all 0.3s ease-in;
+  transform: translateY(-10px);
+}
+
+.card-image > .detail-btn:hover:not(:disabled) {
+  visibility: visible;
+  background-color: var(--primary);
+  box-shadow: var(--shadow-glow);
+  border: 0px;
+}
+
+.card-image > .detail-btn:active:not(:disabled) {
+  visibility: visible;
+  transform: scale(0.97);
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  line-clamp: 2;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+  line-height: 1.4;
+  min-height: calc(1.4em * 2);
+}
+
+.image-column > .detail-card-image {
+  background-color: transparent;
+  box-shadow: var(--shadow-glow);
+}
+
+.detail-tile {
+  height: 100px;
+}
+
+.award-tile {
+  border: 1px solid var(--primary);
+}
+
+.spinning-icon {
+  display: inline-block;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
